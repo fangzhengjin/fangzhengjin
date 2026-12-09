@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">ZhengJin&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 130, Total Commits  (last year) : 153, Total PRs: 112, Total Issues: 176, Contributed to (last year): 42</desc>
+        <desc id="descId">Total Stars Earned: 130, Total Commits  (last year) : 153, Total PRs: 112, Total Issues: 178, Contributed to (last year): 42</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 89.53775710656697;
+        stroke-dashoffset: 89.52917216520541;
       }
     }
   
@@ -214,7 +214,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >176</text>
+      >178</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
